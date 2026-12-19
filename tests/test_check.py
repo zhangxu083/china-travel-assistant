@@ -136,8 +136,12 @@ class RepositoryCheckTest(unittest.TestCase):
             )),
         ):
             with self.subTest(case=case):
-                self.write(path, content)
-                self.rejects("duplicate YAML key")
+                original = self.read(path)
+                try:
+                    self.write(path, content)
+                    self.rejects(f"{path}: duplicate YAML key")
+                finally:
+                    self.write(path, original)
 
     def test_yaml_merge_with_explicit_override(self):
         codex = self.read(CODEX)
