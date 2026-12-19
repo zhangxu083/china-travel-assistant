@@ -18,6 +18,13 @@ npx skills add zhangxu083/china-travel-assistant --skill china-travel-assistant
 - 周五到西安，周日傍晚走。带两位长辈，想少走路，帮我选住宿区域和每天的重点。
 - 我已经排好了行程。第二天原定坐船，如果停航，附近有哪些可替换的安排？
 
+可在提示词里加 `culture=cn` 或 `culture=international`。省略或留空时默认用 `cn`，英文提问也一样。直接说“国际游客模式”也可以。按需写明同行者的语言、证件类型、支付、餐饮或无障碍需求。
+
+- `culture=cn 杭州三天两晚，带父母，想少走路。`
+- `culture=international 杭州三天两晚，没有中国大陆手机号，需要英文沟通提示。`
+
+两种模式都会查公开的官方信息，标注适用日期、来源和核验日期。需要预约时，打开回复提供的官方入口自行办理。未能核验的安排会标为“待核验”，并提供备选。
+
 想手动安装时，克隆仓库或下载源码，把整个 [`skills/china-travel-assistant`](skills/china-travel-assistant) 目录复制到助手的技能目录。在 Codex 中，当前项目用 `.agents/skills/`，个人全局用 `~/.agents/skills/`。保留目录内的 `references/` 和 `agents/`，然后开启新对话。
 
 ## 一起更新攻略

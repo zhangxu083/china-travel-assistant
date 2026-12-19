@@ -15,6 +15,6 @@
 1. 在[目的地索引](skills/china-travel-assistant/references/index.md)找到对应路线卡。先修改现有卡片。新目的地需要加卡时，也更新索引。
 2. 用自己的话写路线和体验，标注来源、适用日期和核验日期。区分报价与估算，注明按人还是按房、按车计价。
 3. 在仓库根目录运行 `python3 tools/check.py`，核对链接、索引和常见隐私内容。发现问题时，命令会列出位置并以非零状态退出。
-4. 核对行程顺序，再[提交 Pull Request](https://github.com/zhangxu083/china-travel-assistant/compare)。在描述里写清修改地点、适用人群和核验结果。
+4. 核对行程顺序。修改技能行为后，按[行为检查用例](examples/behavior-checks.md)复核，再[提交 Pull Request](https://github.com/zhangxu083/china-travel-assistant/compare)。在描述里写清修改地点、适用人群和核验结果。
 
 只提交你有权按 [MIT-0](LICENSE) 发布的文字。第三方攻略、PDF、照片、地图和截图可以用公开来源链接指向原处。发布前移除身份证件、联系方式、订单号、二维码和其他个人信息。
