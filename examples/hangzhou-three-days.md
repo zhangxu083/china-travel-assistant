@@ -27,6 +27,6 @@
 
 ## 确定日期后核验
 
-- 灵隐飞来峰的预约时段、适用证件、可用名额和景区交通措施待核验。先看[杭州灵隐寺公告](https://www.lingyinsi.org/list_57_2.html)，再查当期官方预约入口。
+- 灵隐飞来峰的预约时段、适用证件、可用名额和景区交通措施待核验。从[官方信息入口](../skills/china-travel-assistant/references/official-sources.md#重点目的地)看灵隐寺公告，再查飞来峰当期预约。若假期公告尚未发布，发布后再查，预约未确认前保留西湖东岸的走法。
 - 各室内备选的开馆日与预约待核验。查[杭州西湖风景名胜区](https://westlake.hangzhou.gov.cn/)和[杭州市拱墅区政府](https://www.gongshu.gov.cn/)的对应场馆公告。
-- 去程和返程车次、到发站待核验。按出行日期查[铁路 12306](https://www.12306.cn/)。
+- 去程和返程车次、到发站待核验。按出行日期查[铁路 12306 的官方入口](../skills/china-travel-assistant/references/official-sources.md#全国与入境)。
