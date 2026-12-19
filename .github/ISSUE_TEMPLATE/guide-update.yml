@@ -1,0 +1,35 @@
+name: "更新目的地攻略"
+description: "报告预约、交通、开放或费用变化，补充可核验的信息。"
+title: "[攻略更新] "
+body:
+  - type: markdown
+    attributes:
+      value: "提交后内容公开。用自己的话概括变化，附公开来源链接。填写前移除证件、订单、联系方式和其他个人信息。"
+  - type: input
+    id: destination
+    attributes:
+      label: "目的地和地点"
+      placeholder: "杭州 · 灵隐飞来峰"
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: "现有内容和建议改法"
+      description: "贴路线卡链接，简述原写法、变化以及对行程的影响。"
+    validations:
+      required: true
+  - type: textarea
+    id: dates
+    attributes:
+      label: "适用日期和核验日期"
+      description: "写明何时生效、何时查到或何时到访。尚未确认的日期可以写待核验。"
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: "公开来源"
+      description: "优先附官方公告或运营方链接。暂无官方来源时，注明现场见闻及仍需核实的事项。"
+    validations:
+      required: true

@@ -1,0 +1,33 @@
+name: "提出更好的旅行路线"
+description: "建议更顺路的景点组合、交通安排，或下雨和约满时的备选。"
+title: "[路线建议] "
+body:
+  - type: markdown
+    attributes:
+      value: "提交后内容公开。请用自己的话写路线，并移除个人信息和订单信息。"
+  - type: input
+    id: destination
+    attributes:
+      label: "目的地和适合人群"
+      placeholder: "杭州 · 亲子两天一晚，坐高铁到杭州东站"
+    validations:
+      required: true
+  - type: textarea
+    id: route
+    attributes:
+      label: "改成怎么走"
+      description: "贴相关路线卡链接，写清原顺序、建议顺序、关键交通和可以减少的折返或等待。"
+    validations:
+      required: true
+  - type: textarea
+    id: backup
+    attributes:
+      label: "受限制时的备选"
+      description: "如遇下雨、约满、景点关闭或末班车赶不上，建议在哪里缩短、替换或返回？"
+  - type: textarea
+    id: conditions
+    attributes:
+      label: "适用日期、实走日期或来源"
+      description: "标明周末或季节限制。涉及开放、费用或班次时，附官方链接及核验日期。还没实走的安排可以注明。"
+    validations:
+      required: true
